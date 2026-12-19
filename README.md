@@ -126,9 +126,6 @@ Ratings are roughly bell-shaped (range 2.6–4.6). The most common band is **3.8
 
 **Buffet** is the most expensive. The pie below shows each type's share of the combined average cost.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/e0a20b9e-3831-4b79-88e9-e393bf373abb" alt="Ratings by online order availability" width="500">
-</p>
 
 ### 9. Online vs offline ratings
 Restaurants that accept online orders are rated higher: median ≈ **3.9** vs ≈ **3.4** for offline-only.
