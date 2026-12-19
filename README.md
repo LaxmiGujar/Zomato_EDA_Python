@@ -66,12 +66,12 @@ Python 3 · Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
 
 Dining attracts ~52% of all 39,192 votes.
 
-<p align="center"><img src="images/votes_by_type.png" alt="Votes by type" width="500"></p>
 
 ### 2. Table booking availability
 Only **8 of 148** restaurants (5.4%) offer table booking; 140 (94.6%) do not.
-
-<p align="center"><img src="images/table_booking_pie.png" alt="Table booking" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3824fda2-b03c-4792-a865-69a98323c675" alt="Average cost share by restaurant type" width="500">
+</p>
 
 ### 3. Top 5 restaurants by votes
 | Rank | Restaurant | Votes |
@@ -82,12 +82,15 @@ Only **8 of 148** restaurants (5.4%) offer table booking; 140 (94.6%) do not.
 | 3 | Onesta (second listing) | 2,556 |
 | 5 | Kabab Magic | 1,720 |
 
-<p align="center"><img src="images/top5_votes.png" alt="Top 5" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0fce61ea-4a8f-4287-88ee-b11f878ddc92" alt="Top 5 restaurants by votes" width="500">
+</p>
 
 ### 4. Rating vs votes
 There is a **weak, non-linear positive relationship**. Restaurants rated below ~3.5 almost never exceed 500 votes, and the very highest vote counts occur at ratings of 4.4–4.6, but many highly rated restaurants still have few votes.
-
-<p align="center"><img src="images/rating_vs_votes.png" alt="Rating vs Votes" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/464dcd3d-fee4-49c6-a26c-a6eea49dd565" alt="Rating vs votes" width="500">
+</p>
 
 ### 5. Average rating by type
 | Type | Avg rating |
@@ -96,18 +99,22 @@ There is a **weak, non-linear positive relationship**. Restaurants rated below ~
 | Buffet | 3.84 |
 | Cafes | 3.77 |
 | Dining | 3.57 |
-
-<p align="center"><img src="images/avg_rating_by_type.png" alt="Average rating by type" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/177c1586-2eae-44cb-b32a-407a05254d38" alt="Number of restaurants by type" width="500">
+</p>
 
 ### 6. Where most restaurants/customers are
 **Dining** dominates with 110 of 148 records (74%), followed by Cafes (23), other (8) and Buffet (7).
-
-<p align="center"><img src="images/restaurant_type_count.png" alt="Type count" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/46cd6e96-4d0b-4503-9c61-1c8666cfd1e3" alt="Number of restaurants by type" width="500">
+</p>
 
 ### 7. Most common ratings
 Ratings are roughly bell-shaped (range 2.6–4.6). The most common band is **3.8–4.0** (30 restaurants), followed by 3.6–3.8 (26).
 
-<p align="center"><img src="images/rating_distribution.png" alt="Rating distribution" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/24f7ac06-914a-423d-ae1a-6b27ecfeb020" alt="Rating distribution" width="500">
+</p>
 
 ### 8. Average cost for two
 | Type | Avg cost (₹) |
@@ -119,12 +126,16 @@ Ratings are roughly bell-shaped (range 2.6–4.6). The most common band is **3.8
 
 **Buffet** is the most expensive. The pie below shows each type's share of the combined average cost.
 
-<p align="center"><img src="images/avg_cost_share_pie.png" alt="Average cost share" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0a20b9e-3831-4b79-88e9-e393bf373abb" alt="Ratings by online order availability" width="500">
+</p>
 
 ### 9. Online vs offline ratings
 Restaurants that accept online orders are rated higher: median ≈ **3.9** vs ≈ **3.4** for offline-only.
 
-<p align="center"><img src="images/online_order_rating_boxplot.png" alt="Boxplot" width="500"></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0a20b9e-3831-4b79-88e9-e393bf373abb" alt="Ratings by online order availability" width="500">
+</p>
 
 ### 10. Offline-ordering records by type
 | Type | Offline (No) | Online (Yes) |
@@ -136,7 +147,6 @@ Restaurants that accept online orders are rated higher: median ≈ **3.9** vs �
 
 **Dining** has by far the most offline-only records (77 of 90 in total).
 
-<p align="center"><img src="images/online_offline_heatmap.png" alt="Heatmap" width="500"></p>
 
 ## 💡 Recommendations
 - **Dining restaurants should add online ordering** – 70% of them are offline-only, and online-enabled restaurants are rated noticeably higher.
@@ -171,4 +181,4 @@ jupyter notebook ZOMATO_EDA_Project.ipynb
 ```
 
 ## 👤 Author
-**Laxmi Gahininath Gujar** – [GitHub](https://github.com/<your-username>) · [LinkedIn](https://linkedin.com/in/<your-profile>)
+**Laxmi Gahininath Gujar** )
